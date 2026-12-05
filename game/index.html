@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Study - Point and Click</title>
+<style>
+  /* Reset and base: the game fills the window and is centred, no scroll. */
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #1a1a2a;
+    overflow: hidden;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  canvas {
+    display: block;
+    margin: 0 auto;
+    cursor: default;
+    background: #1a1a2a;
+    box-shadow: 0 0 40px rgba(0,0,0,0.6);
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="640"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
